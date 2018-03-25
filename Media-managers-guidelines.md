@@ -19,7 +19,11 @@ Roughly, like on Twitter, we publish the news as we go along
 
 
 # Translation terms
+* [EN] "US dollar" -> [ES] "dólar estadounidense"
 * [EN] "US dollar" -> [FR] "dollar états-unien"
+* [EN] "payment processor" -> [ES] "procesador de pagos"
 * [EN] "payment processor" -> [FR] "opérateur de paiement"
+* [EN] "direct debit" -> [ES] "pago domiciliado"
 * [EN] "direct debit" -> [FR] "prélèvement bancaire"
+* [EN] "free and open source" -> [ES] "libre y gratuito"
 * [EN] "free and open source" -> [FR] "libre et gratuit"
