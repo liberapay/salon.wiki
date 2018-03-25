@@ -20,18 +20,18 @@ Roughly, like on Twitter, we publish the news as we go along
 
 # Translation terms
 
-(EN) "US dollar"
-* (ES) "dólar estadounidense"
-* (FR) "dollar états-unien"
+(EN) "direct debit"
+* (ES) "pago domiciliado"
+* (FR) "prélèvement bancaire"
+
+(EN) "free and open source"
+* (ES) "libre y gratuito"
+* (FR) "libre et gratuit"
 
 (EN) "payment processor"
 * (ES) "procesador de pagos"
 * (FR) "opérateur de paiement"
 
-(EN) "direct debit"
-* (ES) "pago domiciliado"
-* (FR) "prélèvement bancaire"
-
-(EN) "free and open source":
-* (ES) "libre y gratuito"
-* (FR) "libre et gratuit"
+(EN) "US dollar"
+* (ES) "dólar estadounidense"
+* (FR) "dollar états-unien"
