@@ -11,7 +11,9 @@ Some guidelines for the Media-managers team.
 
 ## Diaspora
 Roughly, on Diaspora* we almost only publish summary.
-Be careful to keep the same layout in the EN post and the FR one (title size, http link, bold, ...)
+* Be careful to keep the same layout in the EN post and the FR one (title size, http link, bold, ...)
+* Don't forget to put hastags there 1) at the end of the post, and 2) in the post when relevant words are there. Hint: look at previous publications.
+* To write the summary, look at : [monthly news](https://github.com/liberapay/salon/issues?q=label:News) and [Watercooler](https://github.com/liberapay/salon/issues?q=label:Watercooler).
 
 
 ## Mastodon
